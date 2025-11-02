@@ -1,0 +1,11 @@
+# LinkedIn Profile URLs for Scraping
+# Add one LinkedIn profile URL per line
+# Lines starting with # are comments and will be ignored
+
+# Example URLs (replace with your desired profiles):
+https://www.linkedin.com/in/satyanadella/
+https://www.linkedin.com/in/jeffweiner08/
+https://www.linkedin.com/in/richardbranson/
+https://www.linkedin.com/in/neilpatel/
+https://www.linkedin.com/in/danielpink/
+https://www.linkedin.com/in/suryanshsr17/
